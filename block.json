@@ -1,0 +1,18 @@
+{
+  "apiVersion": 3,
+  "name": "booking-by-salon/booking",
+  "title": "Booking by Salon",
+  "category": "widgets",
+  "icon": "calendar-alt",
+  "attributes": {
+    "mode": {
+      "type": "string",
+      "default": "button"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "bbs-pilot-editor",
+  "textdomain": "booking-by-salon"
+}

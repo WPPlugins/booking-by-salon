@@ -1,0 +1,16 @@
+a.bbs-pilot-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: .6em 1.15em;
+    background: #48233b;
+    color: #fff;
+    border-radius: 1.5em;
+    font: inherit;
+    line-height: 1.25;
+    text-decoration: none;
+}
+a.bbs-pilot-button:focus-visible { outline: 3px solid #b74d24; outline-offset: 3px; }
+.bbs-pilot-inline iframe { display: block; border: 0; width: 100%; height: 680px; max-height: 85vh; }

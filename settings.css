@@ -1,0 +1,49 @@
+.bbs-settings.wrap {
+    --bbs-ink: #321f31;
+    --bbs-accent: #573148;
+    --bbs-edge: #e4dbe1;
+    max-width: 760px;
+    margin-top: 30px;
+    color: var(--bbs-ink);
+}
+.bbs-settings .bbs-settings-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 4px 2px 22px;
+}
+.bbs-settings-header img { border-radius: 12px; }
+.bbs-settings-header h1 { font-size: 25px; font-weight: 650; color: var(--bbs-ink); padding: 0; }
+.bbs-settings-header p { color: #675e66; margin: 3px 0 0; overflow-wrap: anywhere; }
+.bbs-settings .bbs-panel {
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid var(--bbs-edge);
+    border-radius: 14px;
+    margin: 0 0 12px;
+    padding: clamp(20px, 4vw, 36px);
+    box-shadow: 0 2px 5px #321f3109;
+}
+.bbs-settings h2 { color: var(--bbs-ink); font-size: clamp(21px, 3vw, 27px); line-height: 1.2; margin: 0 0 24px; }
+.bbs-settings .bbs-field-label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+.bbs-settings input[type=url] { width: 100%; min-height: 46px; padding: 8px 14px; border: 1px solid #94848f; border-radius: 8px; font-size: 15px; }
+.bbs-settings .bbs-hint { color: #60575e; margin: 10px 0 0; max-width: 70ch; line-height: 1.55; }
+.bbs-settings .submit { margin: 18px 0 0; padding: 0; }
+.bbs-settings .button-primary { background: var(--bbs-accent); border-color: var(--bbs-accent); border-radius: 8px; font-weight: 600; padding: 6px 17px; min-height: 42px; }
+.bbs-settings .button-primary:hover, .bbs-settings .button-primary:focus { background: #3c2636; border-color: #3c2636; }
+.bbs-settings :is(a,button,input,summary):focus-visible { outline: 3px solid #b95432; outline-offset: 3px; }
+.bbs-settings a { color: var(--bbs-accent); text-underline-offset: 3px; }
+.bbs-settings .bbs-panel-foot { margin-top: 25px; border-top: 1px solid var(--bbs-edge); padding-top: 18px; }
+.bbs-settings .bbs-salon { border-left: 4px solid #df7958; padding: 13px 18px; background: #fbf5f2; border-radius: 0 8px 8px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+.bbs-salon strong { font-size: 18px; line-height: 1.4; overflow-wrap: anywhere; }
+.bbs-settings .bbs-choice { display: flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 12px; }
+.bbs-choice input[type=checkbox] { margin: 0; flex-shrink: 0; }
+.bbs-settings .bbs-disclosure { padding: 0 clamp(16px, 3vw, 24px); }
+.bbs-disclosure > summary { cursor: pointer; font-weight: 600; padding: 16px 0; }
+.bbs-settings .bbs-disclosure[open] { padding-bottom: 20px; }
+.bbs-disclosure code { overflow-wrap: anywhere; }
+.bbs-settings .notice { margin: 0 0 14px; }
+@media (max-width: 600px) {
+    .bbs-settings.wrap { margin-top: 18px; }
+    .bbs-settings .button { min-height: 44px; }
+}
